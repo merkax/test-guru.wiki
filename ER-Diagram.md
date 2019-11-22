@@ -1,1 +1,1 @@
-ER for TestGuru![](https://ibb.co/9wZnR0D)
+[ER](https://ibb.co/9wZnR0D) for TestGuru!
